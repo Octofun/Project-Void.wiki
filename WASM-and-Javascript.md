@@ -8,4 +8,4 @@ The thing that tipped me was the comments and the long function line. Devtools p
 
 The first line was Module which was something I saw inside the web assembly module in libwebp. The debugger further strengthened the theory.
 
-the link to that[record.js](https://github.com/Octofun/Project-Void/blob/main/record.js)
+the link to that [record.js](https://github.com/Octofun/Project-Void/blob/main/record.js)
