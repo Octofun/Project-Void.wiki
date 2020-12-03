@@ -17,6 +17,15 @@ on the first command in wsl, remove the shebang operator<br>
 on the second try<br>
 it fails with this linking error<br>
 `/usr/bin/ld: cannot find -lm`
+
 `collect2: error: ld returned 1 exit status`
 <br>
 time to try out on gcloud
+
+
+
+okay, now the samples were orchestrated. These two datasets were used
+* [Microsoft Scalable Noisy Speech Dataset (MS-SNSD)](https://github.com/microsoft/MS-SNSD)<br>
+* [Xiph own dataset](https://media.xiph.org/rnnoise/rnnoise_contributions.tar.gz)<br>
+This kinda didn't reflect the real-world usage. We have to generate our own dataset(Drastic measure) or find a suitable dataset
+
