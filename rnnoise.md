@@ -20,6 +20,8 @@ open the file in vim and run  the following cmd<br>
 :set ff=unix<br>
 
 
+training would need a GPU which supports CUDA<br>
+
 
 okay, now the samples were orchestrated. These two datasets were used
 * [Microsoft Scalable Noisy Speech Dataset (MS-SNSD)](https://github.com/microsoft/MS-SNSD)<br>
