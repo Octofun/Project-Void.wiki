@@ -21,6 +21,7 @@ open the file in vim and run  the following cmd<br>
 
 
 training would need a GPU which supports CUDA<br>
+please try on a Linux devices<br>
 
 
 okay, now the samples were orchestrated. These two datasets were used
